@@ -1,0 +1,211 @@
+{
+  "cotton_tshirt": {
+    "name": "Cotton T-Shirt",
+    "category": "top",
+    "water": 700,
+    "microplastics": 0,
+    "country": "Bangladesh",
+    "wage": 0.33,
+    "livingWage": 0.54,
+    "hoursToMake": 4,
+    "price": 15
+  },
+  "polyester_tshirt": {
+    "name": "Polyester T-Shirt",
+    "category": "top",
+    "water": 52,
+    "microplastics": 700000,
+    "country": "China",
+    "wage": 0.62,
+    "livingWage": 1.00,
+    "hoursToMake": 3,
+    "price": 12
+  },
+  "button_shirt": {
+    "name": "Button-Up Shirt",
+    "category": "top",
+    "water": 700,
+    "microplastics": 0,
+    "country": "Bangladesh",
+    "wage": 0.33,
+    "livingWage": 0.54,
+    "hoursToMake": 5,
+    "price": 25
+  },
+  "polyester_hoodie": {
+    "name": "Polyester Hoodie",
+    "category": "top",
+    "water": 52,
+    "microplastics": 700000,
+    "country": "China",
+    "wage": 0.62,
+    "livingWage": 1.00,
+    "hoursToMake": 6,
+    "price": 35
+  },
+  "wool_sweater": {
+    "name": "Wool Sweater",
+    "category": "top",
+    "water": 1200,
+    "microplastics": 0,
+    "country": "China",
+    "wage": 0.62,
+    "livingWage": 1.00,
+    "hoursToMake": 8,
+    "price": 45
+  },
+  "tank_top": {
+    "name": "Tank Top",
+    "category": "top",
+    "water": 400,
+    "microplastics": 0,
+    "country": "Bangladesh",
+    "wage": 0.33,
+    "livingWage": 0.54,
+    "hoursToMake": 2,
+    "price": 10
+  },
+  "jeans": {
+    "name": "Jeans",
+    "category": "bottom",
+    "water": 1800,
+    "microplastics": 0,
+    "country": "Bangladesh",
+    "wage": 0.33,
+    "livingWage": 0.54,
+    "hoursToMake": 8,
+    "price": 40
+  },
+  "cotton_pants": {
+    "name": "Cotton Pants",
+    "category": "bottom",
+    "water": 900,
+    "microplastics": 0,
+    "country": "India",
+    "wage": 0.38,
+    "livingWage": 0.60,
+    "hoursToMake": 6,
+    "price": 30
+  },
+  "polyester_leggings": {
+    "name": "Polyester Leggings",
+    "category": "bottom",
+    "water": 48,
+    "microplastics": 700000,
+    "country": "Vietnam",
+    "wage": 0.45,
+    "livingWage": 0.70,
+    "hoursToMake": 3,
+    "price": 20
+  },
+  "shorts": {
+    "name": "Shorts",
+    "category": "bottom",
+    "water": 550,
+    "microplastics": 0,
+    "country": "Bangladesh",
+    "wage": 0.33,
+    "livingWage": 0.54,
+    "hoursToMake": 3,
+    "price": 18
+  },
+  "skirt": {
+    "name": "Skirt",
+    "category": "bottom",
+    "water": 650,
+    "microplastics": 0,
+    "country": "India",
+    "wage": 0.38,
+    "livingWage": 0.60,
+    "hoursToMake": 4,
+    "price": 25
+  },
+  "sneakers": {
+    "name": "Sneakers",
+    "category": "footwear",
+    "water": 2000,
+    "microplastics": 50000,
+    "country": "Vietnam",
+    "wage": 0.45,
+    "livingWage": 0.70,
+    "hoursToMake": 10,
+    "price": 60
+  },
+  "leather_boots": {
+    "name": "Leather Boots",
+    "category": "footwear",
+    "water": 2500,
+    "microplastics": 0,
+    "country": "China",
+    "wage": 0.62,
+    "livingWage": 1.00,
+    "hoursToMake": 12,
+    "price": 80
+  },
+  "sandals": {
+    "name": "Sandals",
+    "category": "footwear",
+    "water": 600,
+    "microplastics": 30000,
+    "country": "Vietnam",
+    "wage": 0.45,
+    "livingWage": 0.70,
+    "hoursToMake": 4,
+    "price": 25
+  },
+  "canvas_shoes": {
+    "name": "Canvas Shoes",
+    "category": "footwear",
+    "water": 850,
+    "microplastics": 0,
+    "country": "China",
+    "wage": 0.62,
+    "livingWage": 1.00,
+    "hoursToMake": 6,
+    "price": 35
+  },
+  "denim_jacket": {
+    "name": "Denim Jacket",
+    "category": "outerwear",
+    "water": 2100,
+    "microplastics": 0,
+    "country": "Bangladesh",
+    "wage": 0.33,
+    "livingWage": 0.54,
+    "hoursToMake": 10,
+    "price": 50
+  },
+  "puffer_jacket": {
+    "name": "Polyester Puffer Jacket",
+    "category": "outerwear",
+    "water": 80,
+    "microplastics": 730000,
+    "country": "China",
+    "wage": 0.62,
+    "livingWage": 1.00,
+    "hoursToMake": 8,
+    "price": 70
+  },
+  "leather_jacket": {
+    "name": "Leather Jacket",
+    "category": "outerwear",
+    "water": 3500,
+    "microplastics": 0,
+    "country": "China",
+    "wage": 0.62,
+    "livingWage": 1.00,
+    "hoursToMake": 15,
+    "price": 150
+  },
+  "windbreaker": {
+    "name": "Windbreaker",
+    "category": "outerwear",
+    "water": 65,
+    "microplastics": 500000,
+    "country": "Vietnam",
+    "wage": 0.45,
+    "livingWage": 0.70,
+    "hoursToMake": 5,
+    "price": 40
+  }
+}
