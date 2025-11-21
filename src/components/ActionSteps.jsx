@@ -28,7 +28,7 @@ function ActionSteps() {
 
           <div className="space-y-6 text-base text-gray-700 leading-relaxed">
             <p>
-              As we can see, the fashion and clothing industry has a massive environmental cost behind the scenes that humans are typically unaware of. Single outfits can release hundreds of thousands of microplastics into the earth while also costing thousands of gallons of water to produce. This effect can devastate environments, especially in places like India where there are water shortages.
+              As we can see, the fashion and clothing industry has a massive environmental cost behind the scenes that humans are typically unaware of. Initially, I was shocked to see the water output and microplastic output of a single piece of clothing, when I have a whole closet of clothes that I'm not very mindful of. In addition, the difference in minimum wage and living wage in developing countries shocked me, and made me realize how much we benefit from exploitation of workers. These effects can devastate environments, especially in places like India where there are water shortages.
             </p>
 
             <p>
