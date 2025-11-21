@@ -3,14 +3,14 @@ function OutfitSummary({ selectedGarments, onCalculate, canCalculate }) {
     <div className="card p-6">
       <div className="flex items-center gap-2 mb-4">
         <span className="text-2xl">👕</span>
-        <h3 className="text-xl font-bold text-dark-charcoal">What You Picked</h3>
+        <h3 className="text-xl font-bold text-dark-charcoal">Shopping Cart</h3>
       </div>
 
       {selectedGarments.length === 0 ? (
         <div className="text-center py-8">
           <div className="text-5xl mb-4 opacity-20">👔</div>
           <p className="text-warm-gray text-sm">
-            Click on some clothes to get started
+            Select clothes to build your outfit
           </p>
         </div>
       ) : (

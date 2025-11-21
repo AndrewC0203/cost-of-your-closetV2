@@ -27,7 +27,7 @@ function MicroplasticImpact({ impacts }) {
             Microplastic Pollution
           </h2>
           <p className="text-lg text-warm-gray max-w-2xl mx-auto">
-            Invisible but devastating impact on our oceans. Microplastics have a lasting impact on our environment, especially aquatic life.
+            Microplastics are invisible but have a devastating impact on our oceans. Microplastics have a lasting impact on our environment, especially aquatic life.
           </p>
         </div>
 

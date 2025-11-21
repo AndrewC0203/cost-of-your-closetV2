@@ -13,7 +13,7 @@ function ActionSteps() {
     {
       emoji: "🌱",
       title: "Choose Natural Fibers",
-      description: "When buying new, prioritize organic cotton, linen, hemp, and wool over polyester, which emits hundreds of thousand of microplastics into our environment."
+      description: "When buying new, prioritize organic material such as cotton over polyester, which emits hundreds of thousand of microplastics into our environment."
     }
   ];
 

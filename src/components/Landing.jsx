@@ -23,8 +23,7 @@ function Landing({ onStart }) {
         </p>
 
         <p className="text-base md:text-lg text-warm-gray/80 mb-12 max-w-xl mx-auto">
-          Every piece of clothing has a significant impact, from water usage to worker wages.
-          Build your outfit and see the real global impact.
+          Every piece of clothing has a significant behind the scenes impact on the environment. Build an outfit to discover the hidden costs.
         </p>
 
         <button

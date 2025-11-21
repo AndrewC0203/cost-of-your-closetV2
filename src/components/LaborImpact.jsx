@@ -5,10 +5,10 @@ function LaborImpact({ impacts }) {
         {/* Header */}
         <div className="mb-8">
           <h2 className="text-3xl font-bold text-dark-charcoal mb-2">
-            Who Made Your Clothes?
+            The Labor Cost of Your Clothes
           </h2>
           <p className="text-base text-warm-gray">
-            Here's what workers actually get paid versus the minimum living wage according to the <em>Global Living Wage Coalition</em>
+            What workers actually get paid versus the minimum living wage according to the <em>Global Living Wage Coalition</em>
           </p>
         </div>
 
